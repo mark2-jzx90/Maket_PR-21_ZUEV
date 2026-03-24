@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Maket_table</string>
+    <string name="email">EMAIL</string>
+    <string name="login">Логин</string>
+    <string name="log">Введите логин</string>
+    <string name="mail">Введите почту</string>
+    <string name="button">Отправить</string>
+</resources>
